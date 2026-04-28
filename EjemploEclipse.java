@@ -12,11 +12,7 @@ public class enteros {
 
 }
 
-// ---------------------------------------------------------------
-
-/**
- * Programa Eclipse encapsulación y Librerías
- */
+// Estamos en la practica
 package Inicio;
 
 import java.util.Scanner;
